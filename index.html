@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man com Perseguição</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ui">
+        <h2>Pontos: <span id="score">0</span></h2>
+    </div>
+    
+    <canvas id="gameCanvas"></canvas>
+
+    <div class="controls">
+        <button class="btn-up" onclick="changeDir('up')">↑</button>
+        <button class="btn-left" onclick="changeDir('left')">←</button>
+        <button class="btn-right" onclick="changeDir('right')">→</button>
+        <button class="btn-down" onclick="changeDir('down')">↓</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

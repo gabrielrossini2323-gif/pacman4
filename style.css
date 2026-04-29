@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    background-color: #111;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    touch-action: manipulation;
+}
+
+canvas {
+    border: 3px solid #333;
+    background-color: black;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(3, 70px);
+    grid-template-rows: repeat(2, 70px);
+    grid-gap: 15px;
+    margin-top: 30px;
+}
+
+button {
+    width: 70px;
+    height: 70px;
+    font-size: 28px;
+    background: #333;
+    color: yellow;
+    border: 2px solid #555;
+    border-radius: 15px;
+    transition: background 0.2s;
+}
+
+button:active {
+    background: #555;
+}
+
+.btn-up { grid-column: 2; }
+.btn-left { grid-column: 1; grid-row: 2; }
+.btn-down { grid-column: 2; grid-row: 2; }
+.btn-right { grid-column: 3; grid-row: 2; }
